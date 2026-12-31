@@ -36,7 +36,7 @@ Cd_data = [1.8369, 1.994, 2.0296, 2.0625, 2.146]
 
 #PROFESSOR BERTHET'S VALUES "Analytical modelling of an aerobraking orbit" (2026), Table A.2. Height in meters and density in kg/m^3
 h_data = [100000, 110000, 120000, 130000, 140000, 150000, 180000, 200000, 250000, 300000, 350000, 400000, 450000, 500000, 600000, 700000, 800000, 900000, 1000000]
-rho_data = [5.64e-7, 8.47e-8, 1.87e-8, 6.93e-9, 3.43e-9, 1.97e-9, 5.75e-10, 3.05e-10, 8.38e-11, 2.87e-11, 1.12e-11, 4.75e-12, 2.14e-12, 1e-12, 2.47e-13, 6.92e-14, 2.26e-14, 8.93e-15, 4.37e-15]
+density_data = [5.64e-7, 8.47e-8, 1.87e-8, 6.93e-9, 3.43e-9, 1.97e-9, 5.75e-10, 3.05e-10, 8.38e-11, 2.87e-11, 1.12e-11, 4.75e-12, 2.14e-12, 1e-12, 2.47e-13, 6.92e-14, 2.26e-14, 8.93e-15, 4.37e-15]
 for i in range(Orbit_time): #simulate for num of orbits, 8000 being just over 1 orbit
     x += vx * dt
     y += vy * dt
@@ -47,7 +47,7 @@ for i in range(Orbit_time): #simulate for num of orbits, 8000 being just over 1 
     if h < 80000:
      print ("Crashed.")     #80000 is too low to survive, so if the spacecraft goes below this height, it is considered to have crashed.
      break
-    density = 10**np.interp(h, (h_data), np.log10(rho_data))# density in kg/m^3
+    density = 10**np.interp(h, (h_data), np.log10(density_data))# density in kg/m^3
     n = density/2.4875e-26      # molecular number density in m^-3 with 2.4875e-26 being the mass of a single air molecule in kg
     mean_free_path = 1/(2**0.5*math.pi*3e-10**2*n)  #mean free path in meters with 3e-10 being the diameter of an air molecule in meters
     Kn = mean_free_path/L   # average distance between collisions divided by the length of the object
