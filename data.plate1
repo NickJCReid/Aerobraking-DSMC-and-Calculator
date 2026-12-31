@@ -1,0 +1,18 @@
+surf file for a flat plate facing the flow
+
+4 points
+4 lines
+
+Points
+
+1	2.00 4.00
+2	2.00 6.00
+3	2.10 6.00
+4	2.10 4.00
+
+Lines
+
+1 1 2
+2 2 3
+3 3 4
+4 4 1
