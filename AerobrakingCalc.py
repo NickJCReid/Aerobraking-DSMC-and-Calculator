@@ -5,7 +5,7 @@ import math
 import numpy as np
 
 Starting_Height = 120000 #starting height of spacecraft in meters
-Orbit_time = 8000 #simulate for num of orbits, 8000 being just over 1 orbit
+Orbit_time = 40000 #simulate for num of orbits, 8000 being just over 1 orbit
 
 GM = 3.986e14  # earth's gravitational constant in m^3/s^2
 R = 6371000.0 # earth radius in meters

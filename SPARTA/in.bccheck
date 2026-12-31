@@ -1,5 +1,5 @@
 ################################################################################
-# 2d flow around a circle
+# 2D flat plate, Kn = 1.25, boundary check (open top and bottom)
 #
 # Note:
 #  - The "comm/sort" option to the "global" command is used to match MPI runs.
