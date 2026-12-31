@@ -18,14 +18,14 @@ I found that collisions resulted in 16% less peak heating at 120 km than when co
 I validated my code by running Professor Berthet's conditions through my calculator code, which resulted in:
 - Starting velocity: 10191 m/s (paper: 10191) 
 - Change in velocity: 1.53 m/s (paper: 1.53) 
-- Peak heating: 1815 W/m^2 (paper: 1814).
+- Peak heating: 1815 W/m^2 (paper: 1814)
 
 ## Files
 - The validation can be seen in `ProfessorBerthetPaperCheck.py`.
 - The main calculator code can be found in `AerobrakingCalc.py`.
 - A graph showing the spacecraft's behaviour due to aerobraking can be seen in `orbit.png`.
 - The libraries that need to be imported can be found in `requirements.txt`.
-- For my SPARTA DSMC runs go to the `SPARTA` folder where `in.hyperbig` is Kn = 1.25
+- For my SPARTA DSMC runs go to the `SPARTA` folder where `in.hyperbig` is Kn = 1.25.
 
 ## How to Run
 Run `pip install matplotlib numpy` to install the library then `python3 AerobrakingCalc.py`.
