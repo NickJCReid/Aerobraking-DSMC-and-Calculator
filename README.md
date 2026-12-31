@@ -27,7 +27,7 @@ I validated my code by running Professor Berthet's conditions through my calcula
 - The libraries that need to be imported can be found in `requirements.txt`.
 - For my SPARTA DSMC runs go to the `SPARTA` folder where `in.hyperbig` is Kn = 1.25.
 - `Nicholas Reid - DSMC Flat Plate Study - Old.docx` is the report initially sent to Professor Sakai and Professor Berthet with a smaller box size.
-- `Nicholas Reid - DSMC Flat Plate Study - New.docx` is a new, updated report, following Professor Berthet's feedback and also including the calculator work.
+- `Nicholas Reid - DSMC Flat Plate Study - New.docx` is a new, updated report, following Professor Berthet's feedback and also including the calculator work. (In progress)
 - `Plate DSMC.xlsx` is the spreadsheet that I tracked values on throughout my SPARTA runs.
 
 ## How to Run
