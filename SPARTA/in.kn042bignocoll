@@ -1,5 +1,5 @@
 ################################################################################
-# # 2D flat plate, Kn = 0.417, collisionless
+# 2D flat plate, Kn = 0.417, collisionless
 #
 # Note:
 #  - The "comm/sort" option to the "global" command is used to match MPI runs.
