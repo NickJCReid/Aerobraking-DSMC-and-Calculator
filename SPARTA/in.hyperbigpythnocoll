@@ -1,0 +1,50 @@
+################################################################################
+# 2d flow around a circle
+#
+# Note:
+#  - The "comm/sort" option to the "global" command is used to match MPI runs.
+#  - The "twopass" option is used to match Kokkos runs.
+# The "comm/sort" and "twopass" options should not be used for production runs.
+################################################################################
+
+seed	    	    12345
+dimension   	    2
+global              gridcut 0.0 comm/sort yes
+
+boundary	    o r p
+
+create_box  	    -8 10 -8 18 -0.5 0.5
+create_grid 	    72 104 1 
+balance_grid        rcb cell
+
+variable	    n equal 3.0e18
+
+global		    nrho ${n} fnum 3.0e15
+
+species		    air.species N O
+mixture		    air N O vstream 7500.0 0 0 
+
+read_surf           data.plate1
+surf_collide	    1 diffuse 300.0 1.0
+surf_modify         all collide 1
+
+#collide             vss air air.vss
+
+fix		    in emit/face air xlo twopass # subsonic 0.1 NULL
+
+timestep 	    1.0e-5
+
+#dump                2 image all 50 image.*.ppm type type pdiam 0.1 &
+#                    surf proc 0.01 size 512 512 zoom 1.75 &
+#                    gline yes 0.005 
+#dump_modify	    2 pad 4
+compute		    1 surf all all fx fy etot
+fix		    1 ave/surf all 1 100 100 c_1[*]
+compute		    2 reduce sum f_1[1] f_1[2]
+compute		    3 reduce max f_1[3]
+variable	    Cd equal c_2[1]/(0.5*v_n*2.4875e-26*7500^2*2)
+variable	    Ch equal c_3/(0.5*v_n*2.4875e-26*7500^3)
+stats		    100
+stats_style         step cpu np nattempt ncoll nscoll c_2[1] c_2[2] c_3 v_Cd v_Ch
+run 		    4000
+
