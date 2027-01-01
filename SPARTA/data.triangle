@@ -1,0 +1,16 @@
+surf file for a triangle facing the flow
+
+3 points
+3 lines
+
+Points
+
+1	2.00 5.00
+2	3.00 6.00
+3	3.00 4.00
+
+Lines
+
+1 1 2
+2 2 3
+3 3 1
