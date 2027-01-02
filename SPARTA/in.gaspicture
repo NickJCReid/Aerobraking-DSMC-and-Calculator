@@ -1,5 +1,5 @@
 ################################################################################
-# 2d flow around a circle
+# 2D flat plate, Kn = 0.417, with collisions, with picture output added
 #
 # Note:
 #  - The "comm/sort" option to the "global" command is used to match MPI runs.
