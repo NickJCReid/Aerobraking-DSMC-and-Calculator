@@ -1,5 +1,5 @@
 ################################################################################
-# 2d flow around a circle, Kn = 0.417
+# 2d flow around a circle, Kn = 0.417 with collisions
 #
 # Note:
 #  - The "comm/sort" option to the "global" command is used to match MPI runs.
