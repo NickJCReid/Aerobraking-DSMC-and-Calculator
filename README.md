@@ -16,9 +16,9 @@ I found that collisions resulted in 16% less peak heating at 120 km than when co
 
 ## Validation
 I validated my code by running Professor Berthet's conditions through my calculator code, which resulted in:
-- Starting velocity: 10191 m/s (paper: 10191) 
+- Starting velocity: 10,191 m/s (paper: 10,191) 
 - Change in velocity: 1.53 m/s (paper: 1.53) 
-- Peak heating: 1815 W/m^2 (paper: 1814)
+- Peak heating: 1,815 W/m^2 (paper: 1,814)
 
 ## Files
 - The validation can be seen in `ProfessorBerthetPaperCheck.py`.
