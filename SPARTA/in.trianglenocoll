@@ -1,5 +1,5 @@
 ################################################################################
-# 2D flow around a triangle, collisionless
+# 2D flow around a triangle, Kn = 0.417, collisionless
 #
 # Note:
 #  - The "comm/sort" option to the "global" command is used to match MPI runs.
