@@ -24,7 +24,7 @@ I validated my code by running Professor Berthet's conditions through my calcula
 - The validation can be seen in `ProfessorBerthetPaperCheck.py`.
 - The main calculator code can be found in `AerobrakingCalc.py`.
 - A graph showing the spacecraft's behaviour due to aerobraking can be seen in `orbit.png`.
-- A diagram of how the gas hits the plate at Kn = 0.42 can be seen in `gas.png`.
+- A diagram of the gas density around the plate at Kn = 0.42 can be seen in `gas.png`.
 - The libraries that need to be imported can be found in `requirements.txt`.
 - For my SPARTA DSMC runs go to the `SPARTA` folder where `in.hyperbig` is Kn = 1.25.
 - `Nicholas Reid - DSMC Flat Plate Study - Old.docx` is the report initially sent to Professor Sakai and Professor Berthet with a smaller box size.
